@@ -6,11 +6,16 @@ However for most future workshops the programming will be more advanced, so some
 
 ### Where to get started:
 
-* [codecademy.com](https://www.codecademy.com) <br>Very nice introduction to most programming languages. If you want to come to our workshops we recommend the command line tutorial and the Python course.
-* [Resources for learning bioinformatics](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/) (_discussion thread with links_)
-* [Coursera.org](https://www.coursera.org/) free online courses:
+* [**Codecademy**](https://www.codecademy.com) <br>Very nice introduction to most programming languages. If you want to come to our workshops we recommend the command line tutorial and the Python course.
+* [**Resources for learning bioinformatics**](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/) (_discussion thread with links_)
+* [**Coursera.org**](https://www.coursera.org/) free online courses:
    * [Bioinformatics: Life Sciences on Your Computer](https://www.coursera.org/course/bioinform)
    * [Bioinformatic Methods I](https://www.coursera.org/learn/systems-biology)
-   * [Bioinformatics Algorithms I](https://www.coursera.org/course/bioinformatics)
+   * [Python [Programming] for Genomic Data Science](https://www.coursera.org/course/genpython)
+   * [Interactive Python Programming](https://www.coursera.org/course/interactivepython1) - teaches you to make a simple game (this may or may not be up your street!)
 
-We will be posting tutorials at some point on our wiki
+   **More advanced:**
+   * [Bioinformatics Algorithms I](https://www.coursera.org/course/bioinformatics)
+   * [Stanford - Computer Science 101](https://www.coursera.org/course/cs101)
+
+We will be posting tutorials here at some point, on topics such as setting up a Windows VM to access the Unix command line<sup>[?](https://en.wikipedia.org/wiki/Unix_shell)</sup>
