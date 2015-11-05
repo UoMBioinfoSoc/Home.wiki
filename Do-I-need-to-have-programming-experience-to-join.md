@@ -1,6 +1,6 @@
 ### Q: `Do I need programming experience to join Bioinfo Soc?`
 
-You should be fine without it for [the first workshop](https://www.facebook.com/events/857217957729738/) for example, where we will just be learning about git, a code management/sharing tool.
+There are people at all levels of life science who don't have programming experience, from undergrads, up to postdocs and senior researchers. You should be fine without it for [the first workshop](https://www.facebook.com/events/857217957729738/) for example, where we will just be learning about git, a code management/sharing tool.
 
 However for most future workshops the programming will be more advanced, so some knowledge would be needed. If you really want to get into it there's plenty of online material to get you started, but unfortunately we can't teach you the very basic stuff.
 
