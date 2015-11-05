@@ -1,8 +1,8 @@
 * [Main website](http://uombio.info)
+  * [About](http://uombio.info/about/)
   * [Schedule](http://uombio.info/schedule)
   * [Sign up](http://uombio.info/join/)
   * [Report a problem](https://github.com/UoMBioinfoSoc/UoMBioinfoSoc.github.io/issues)
-  * [Contact](http://uombio.info/about/)
 * [Facebook](https://facebook.com/UoMBioinfoSoc)
 * [Twitter](https://twitter.com/UoMBioinfoSoc)
 
