@@ -1,1 +1,1 @@
-[Wiki home](https://github.com/UoMBioinfoSoc/Home/wiki). UoM Bioinformatics Society 2015
+_UoM Bioinfo Soc 2015_ | [Wiki home](https://github.com/UoMBioinfoSoc/Home/wiki)
