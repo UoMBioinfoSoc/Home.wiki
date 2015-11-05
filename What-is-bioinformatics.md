@@ -2,6 +2,7 @@
 
 Good question...
 
+![](https://raw.githubusercontent.com/UoMBioinfoSoc/UoMBioinfoSoc.github.io/master/assets/images/storage/bioinfo-rocket-science.jpg)
 ### Where to get started:
 
 * [**Resources for learning bioinformatics**](https://www.reddit.com/r/bioinformatics/comments/191ykr/resources_for_learning_bioinformatics/) (_discussion thread with links_)
