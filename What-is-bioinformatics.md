@@ -2,13 +2,15 @@
 
 Good question...
 
-"[Bioinformatics is just like bench science and should be treated as such](Bioinformatics is just like bench science and should be treated as such)" according to Richard Edwards
+"_Bioinformatics is just like bench science and should be treated as such_" according to Richard Edwards:
 
-> Bioinformatics is science. Full stop. It is no better than other science. It is no worse than other science. People do it right. People do it wrong.
+> **Bioinformatics is science**. Full stop. It is no better than other science. It is no worse than other science. People do it right. People do it wrong.
+
+Read [his full post](http://cabbagesofdoom.blogspot.co.uk/2015/08/bioinformatics-is-just-like-bench.html) for “_8 shocking ways that bioinformatics is just like bench science_”.
 
 #### ...it involves computers, right?
 
-The term bioinformatics is often used in contrast to _computational biology_: Russ Altman [distinguishes between the two](https://rbaltman.wordpress.com/2009/02/18/bioinformatics-computational-biology-same-no/) as:
+The term bioinformatics is often used in contrast to _computational biology_: Russ Altman (Stanford University) [distinguishes between the two](https://rbaltman.wordpress.com/2009/02/18/bioinformatics-computational-biology-same-no/) as:
 
 > Computational biology = the study of biology using computational techniques.  The goal is to learn new biology, knowledge about living sytems.  It is about science.
 
