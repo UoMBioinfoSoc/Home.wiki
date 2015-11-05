@@ -8,7 +8,7 @@ Good question...
 
 Read [his full post](http://cabbagesofdoom.blogspot.co.uk/2015/08/bioinformatics-is-just-like-bench.html) for “_8 shocking ways that bioinformatics is just like bench science_”.
 
-#### ...it involves computers, right?
+#### ...so it's just biology using computers, right?
 
 The term bioinformatics is often used in contrast to _computational biology_: Russ Altman (Stanford University) [distinguishes between the two](https://rbaltman.wordpress.com/2009/02/18/bioinformatics-computational-biology-same-no/) as:
 
