@@ -1,1 +1,1 @@
-_UoM Bioinfo Soc 2015_ | [Wiki home](https://github.com/UoMBioinfoSoc/Home/wiki)
+UoM Bioinfo Soc 2015 | [**Wiki home**](https://github.com/UoMBioinfoSoc/Home/wiki)
