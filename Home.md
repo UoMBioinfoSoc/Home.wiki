@@ -1,4 +1,4 @@
-# UoM Bioinformatics Society <sup><sub>[uombio.info](http://uombio.info)</sub></sup>
+# UoM Bioinformatics Society <sup><sub><sub>[uombio.info](http://uombio.info)</sub></sub></sup>
 
 #### Welcome to the University of Manchester Bioinfo Soc Wiki!
 
