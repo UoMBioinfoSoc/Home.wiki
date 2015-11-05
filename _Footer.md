@@ -1,1 +1,1 @@
-UoM Bioinfo Soc 2015 | [**Wiki home page**](https://github.com/UoMBioinfoSoc/Home/wiki)
+UoM Bioinfo Soc 2015 | [**Wiki home page**](https://github.com/UoMBioinfoSoc/Home/wiki) | [Website](http://uombio.info) | [Facebook](https://facebook.com/UoMBioinfoSoc) | [Twitter](https://twitter.com/UoMBioinfoSoc)
