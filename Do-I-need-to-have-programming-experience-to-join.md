@@ -19,3 +19,7 @@ However for most future workshops the programming will be more advanced, so some
    * [Stanford - Computer Science 101](https://www.coursera.org/course/cs101)
 
 We will be posting tutorials here at some point, on topics such as setting up a Windows VM to access the Unix command line<sup>[?](https://en.wikipedia.org/wiki/Unix_shell)</sup>
+
+**See also**:
+
+* FAQ: [`What is bioinformatics and where can I read more about it?`](https://github.com/UoMBioinfoSoc/Home/wiki/What-is-bioinformatics)
