@@ -1,5 +1,5 @@
 # UoM Bioinfo Soc ~ [uombio.info](http://uombio.info)
 
-Welcome to the University of Manchester Bioinformatics Society Wiki!
+#### Welcome to the University of Manchester Bioinformatics Society Wiki!
 
 We're just setting up: answers to some of our FAQs are in the sidebar to the right.
