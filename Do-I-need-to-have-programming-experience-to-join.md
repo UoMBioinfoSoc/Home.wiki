@@ -22,4 +22,4 @@ We will be posting tutorials here at some point, on topics such as setting up a 
 
 **See also**:
 
-* FAQ: [`What is bioinformatics and where can I read more about it?`](https://github.com/UoMBioinfoSoc/Home/wiki/What-is-bioinformatics)
+* **Q: [`What is bioinformatics and where can I read more about it?`](https://github.com/UoMBioinfoSoc/Home/wiki/What-is-bioinformatics)**
