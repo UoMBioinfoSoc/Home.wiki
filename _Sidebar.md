@@ -3,8 +3,6 @@
   * [Schedule](http://uombio.info/schedule)
   * [Sign up](http://uombio.info/join/)
   * [Report a problem](https://github.com/UoMBioinfoSoc/UoMBioinfoSoc.github.io/issues)
-* [Facebook](https://facebook.com/UoMBioinfoSoc)
-* [Twitter](https://twitter.com/UoMBioinfoSoc)
 
 # FAQs
 
